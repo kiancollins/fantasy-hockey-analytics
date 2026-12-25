@@ -1,0 +1,5578 @@
+{
+"timestamp": "2026-09-24T19:14:51Z",
+"status": "success",
+"season": {
+"year": 2027,
+"type": 1,
+"name": "Preseason",
+"displayName": "2026-27"
+},
+"injuries": [
+{
+"id": "25",
+"displayName": "Anaheim Ducks",
+"injuries": [
+{
+"id": "593498",
+"longComment": "Helleson will miss the rest of the preseason after he logged only 9:08 of ice time in Sunday's 6-2 win over San Jose. He produced two goals, 15 points, 39 shots on net, 79 blocked shots and 63 hits in",
+"shortComment": "Helleson (lower body) will be out for at least one week, but he could be available for the start of the regular season, Zach Cavanagh of The Sporting Tribune reports.",
+"status": "Out",
+"date": "2026-09-22T20:08Z",
+"athlete": {
+"firstName": "Drew",
+"lastName": "Helleson",
+"displayName": "Drew Helleson",
+"shortName": "D. Helleson",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4565270",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"returnDate": "2026-10-02"
+}
+},
+{
+"id": "593315",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-19T20:24Z",
+"athlete": {
+"firstName": "A.J.",
+"lastName": "Greer",
+"displayName": "A.J. Greer",
+"shortName": "A.J. Greer",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3648015",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Upper Body",
+"returnDate": "2026-10-02"
+}
+},
+{
+"id": "593299",
+"longComment": "Terry underwent hip surgery in June and received a recovery timeline of 5-6 months. He still seems to be on track for a November return, but the exact date remains unclear. Terry compiled 19 goals, 57",
+"shortComment": "Terry (hip) is slated to be out for another 2-3 months, according to Zach Cavanagh of The Sporting Tribune on Saturday.",
+"status": "Out",
+"date": "2026-09-19T17:40Z",
+"athlete": {
+"firstName": "Troy",
+"lastName": "Terry",
+"displayName": "Troy Terry",
+"shortName": "T. Terry",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3942905",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Hip",
+"detail": "Surgery",
+"returnDate": "2026-11-21"
+}
+},
+{
+"id": "593279",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-18T17:32Z",
+"athlete": {
+"firstName": "Ian",
+"lastName": "Moore",
+"displayName": "Ian Moore",
+"shortName": "I. Moore",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5188523",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"detail": "Not Specified",
+"side": "Not Specified",
+"returnDate": "2026-10-16"
+}
+}
+]
+},
+{
+"id": "1",
+"displayName": "Boston Bruins",
+"injuries": [
+{
+"id": "593596",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-23T19:22Z",
+"athlete": {
+"firstName": "Matthew",
+"lastName": "Poitras",
+"displayName": "Matthew Poitras",
+"shortName": "M. Poitras",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5080221",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"returnDate": "2026-09-25"
+}
+},
+{
+"id": "593387",
+"longComment": "McAvoy is set to serve a six-game suspension to begin the year after slashing the Sabres' Zach Benson during the Bruins' first-round series loss last season. While the right-shot defenseman's draft st",
+"shortComment": "McAvoy logged an even-strength goal on three shots and four PIM in a game-high 28:35 of ice time during Sunday's 3-2 shootout win over the Capitals in preseason play.",
+"status": "Suspension",
+"date": "2026-09-21T05:14Z",
+"athlete": {
+"firstName": "Charlie",
+"lastName": "McAvoy",
+"displayName": "Charlie McAvoy",
+"shortName": "C. McAvoy",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3988803",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "17",
+"name": "INJURY_STATUS_SUSPENSION",
+"description": "Suspension",
+"abbreviation": "SUSP"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Suspension",
+"returnDate": "2026-10-13"
+}
+}
+]
+},
+{
+"id": "2",
+"displayName": "Buffalo Sabres",
+"injuries": [
+{
+"id": "593565",
+"longComment": "Zellweger suffered a concussion during Tuesday's preseason game against the Blue Jackets and will now be sidelined while he works to clear the league's protocol. It's not yet clear whether Zellweger w",
+"shortComment": "Head coach Lindy Ruff said Wednesday that Zellweger has entered the concussion protocol, Paul Hamilton of WGR Sports Radio 550 reports.",
+"status": "Out",
+"date": "2026-09-23T18:12Z",
+"athlete": {
+"firstName": "Olen",
+"lastName": "Zellweger",
+"displayName": "Olen Zellweger",
+"shortName": "O. Zellweger",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4874863",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Concussion",
+"returnDate": "2026-10-01"
+}
+},
+{
+"id": "593561",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-23T18:04Z",
+"athlete": {
+"firstName": "Mattias",
+"lastName": "Samuelsson",
+"displayName": "Mattias Samuelsson",
+"shortName": "M. Samuelsson",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4378656",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"returnDate": "2026-10-08"
+}
+},
+{
+"id": "593171",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-16T16:29Z",
+"athlete": {
+"firstName": "Jason",
+"lastName": "Zucker",
+"displayName": "Jason Zucker",
+"shortName": "J. Zucker",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/2593315",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Abdomen",
+"detail": "Surgery",
+"side": "Not Specified",
+"returnDate": "2026-10-15"
+}
+}
+]
+},
+{
+"id": "3",
+"displayName": "Calgary Flames",
+"injuries": [
+{
+"id": "593347",
+"longComment": "ir",
+"shortComment": "ir",
+"status": "Injured Reserve",
+"date": "2026-09-20T15:45Z",
+"athlete": {
+"firstName": "Jonathan",
+"lastName": "Huberdeau",
+"displayName": "Jonathan Huberdeau",
+"shortName": "J. Huberdeau",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/2562606",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "5",
+"name": "INJURY_STATUS_IR",
+"description": "Injured Reserve",
+"abbreviation": "IR"
+},
+"details": {
+"fantasyStatus": {
+"description": "IR",
+"abbreviation": "IR"
+},
+"type": "Hip",
+"detail": "Surgery",
+"returnDate": "2026-10-08"
+}
+}
+]
+},
+{
+"id": "7",
+"displayName": "Carolina Hurricanes",
+"injuries": [
+{
+"id": "593277",
+"longComment": "Jarvis is coming back from surgery for a torn labrum and rotator cuff. It was his first time on the ice with teammates during his recovery process, which was initially given a 4-6 month timeline in la",
+"shortComment": "Jarvis (shoulder) was on the ice for practice Thursday, Ryan Henkel of The Hockey News reports.",
+"status": "Out",
+"date": "2026-09-17T23:05Z",
+"athlete": {
+"firstName": "Seth",
+"lastName": "Jarvis",
+"displayName": "Seth Jarvis",
+"shortName": "S. Jarvis",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4697396",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Shoulder",
+"detail": "Surgery",
+"side": "Not Specified",
+"returnDate": "2026-10-24"
+}
+},
+{
+"id": "593211",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-16T19:55Z",
+"athlete": {
+"firstName": "Alexander",
+"lastName": "Nikishin",
+"displayName": "Alexander Nikishin",
+"shortName": "A. Nikishin",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4915850",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Contract Dispute",
+"detail": "Not Specified",
+"side": "Not Specified",
+"returnDate": "2026-09-26"
+}
+}
+]
+},
+{
+"id": "4",
+"displayName": "Chicago Blackhawks",
+"injuries": [
+{
+"id": "593606",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-23T22:36Z",
+"athlete": {
+"firstName": "Jordan",
+"lastName": "Greenway",
+"displayName": "Jordan Greenway",
+"shortName": "J. Greenway",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3900260",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"detail": "Not Specified",
+"side": "Not Specified",
+"returnDate": "2026-09-29"
+}
+},
+{
+"id": "593595",
+"longComment": "Bedard is expected to be sidelined until around November due to shoulder surgery that he underwent in July. He's been taking part in some activities during training camp, including taking some slap sh",
+"shortComment": "Head coach Jeff Blashill said Wednesday that Bedard (shoulder) isn't yet close to joining the Blackhawks for practice, Scott Powers of The Athletic reports.",
+"status": "Out",
+"date": "2026-09-23T19:24Z",
+"athlete": {
+"firstName": "Connor",
+"lastName": "Bedard",
+"displayName": "Connor Bedard",
+"shortName": "C. Bedard",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5149125",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Shoulder",
+"returnDate": "2026-11-07"
+}
+}
+]
+},
+{
+"id": "17",
+"displayName": "Colorado Avalanche",
+"injuries": [
+{
+"id": "593477",
+"longComment": "Makar was able to shed the non-contact jersey at Tuesday's practice, which is an encouraging sign for the superstar defenseman. The 27-year-old blueliner wasn't expected to miss any time to begin the ",
+"shortComment": "Makar (lower body) was a full participant in Tuesday's training camp session and could suit up for one of Colorado's upcoming preseason games, per Evan Rawal of the Denver Gazette.",
+"status": "Out",
+"date": "2026-09-22T17:45Z",
+"athlete": {
+"firstName": "Cale",
+"lastName": "Makar",
+"displayName": "Cale Makar",
+"shortName": "C. Makar",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4233563",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"detail": "Not Specified",
+"side": "Not Specified",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593174",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-16T16:58Z",
+"athlete": {
+"firstName": "Trent",
+"lastName": "Miner",
+"displayName": "Trent Miner",
+"shortName": "T. Miner",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4587836",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "5",
+"name": "Goaltender",
+"displayName": "Goaltender",
+"abbreviation": "G",
+"leaf": false
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-26"
+}
+}
+]
+},
+{
+"id": "29",
+"displayName": "Columbus Blue Jackets",
+"injuries": [
+{
+"id": "593629",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-24T13:38Z",
+"athlete": {
+"firstName": "Mikael",
+"lastName": "Pyyhtia",
+"displayName": "Mikael Pyyhtia",
+"shortName": "M. Pyyhtia",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4697824",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593628",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-24T13:36Z",
+"athlete": {
+"firstName": "Luca",
+"lastName": "Del Bel Belluz",
+"displayName": "Luca Del Bel Belluz",
+"shortName": "L. Del Bel Belluz",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5080211",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Shoulder",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593212",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-16T19:55Z",
+"athlete": {
+"firstName": "Adam",
+"lastName": "Fantilli",
+"displayName": "Adam Fantilli",
+"shortName": "A. Fantilli",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5136617",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "9",
+"name": "Free Agent",
+"type": "free-agent",
+"abbreviation": "FA"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+}
+}
+]
+},
+{
+"id": "9",
+"displayName": "Dallas Stars",
+"injuries": [
+{
+"id": "593660",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-24T18:25Z",
+"athlete": {
+"firstName": "Jake",
+"lastName": "Oettinger",
+"displayName": "Jake Oettinger",
+"shortName": "J. Oettinger",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4196914",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "5",
+"name": "Goaltender",
+"displayName": "Goaltender",
+"abbreviation": "G",
+"leaf": false
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"returnDate": "2026-10-02"
+}
+},
+{
+"id": "593647",
+"longComment": "Duchene continues to deal with an undisclosed injury that has limited his ability to get on the ice during camp. While it sounds like the veteran center will start practicing soon, at this point, fant",
+"shortComment": "Duchene will not play in Friday's preseason finale against the Wild, Stars TV host Brien Rea reports.",
+"status": "Out",
+"date": "2026-09-24T17:58Z",
+"athlete": {
+"firstName": "Matt",
+"lastName": "Duchene",
+"displayName": "Matt Duchene",
+"shortName": "M. Duchene",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5161",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Undisclosed",
+"returnDate": "2026-10-02"
+}
+},
+{
+"id": "593638",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-24T14:19Z",
+"athlete": {
+"firstName": "Jaxon",
+"lastName": "Fuder",
+"displayName": "Jaxon Fuder",
+"shortName": "J. Fuder",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5451622",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Undisclosed",
+"detail": "Not Specified",
+"side": "Not Specified",
+"returnDate": "2026-09-25"
+}
+},
+{
+"id": "593633",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-24T14:19Z",
+"athlete": {
+"firstName": "Cameron",
+"lastName": "Hughes",
+"displayName": "Cameron Hughes",
+"shortName": "C. Hughes",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3942461",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Upper Body",
+"returnDate": "2026-09-25"
+}
+},
+{
+"id": "593637",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-24T14:19Z",
+"athlete": {
+"firstName": "Tristan",
+"lastName": "Bertucci",
+"displayName": "Tristan Bertucci",
+"shortName": "T. Bertucci",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5149248",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-25"
+}
+},
+{
+"id": "593402",
+"longComment": "Blackwell could still return for an upcoming preseason contest, but his focus will be on the Opening Night clash with St. Louis on Oct. 2. In 70 regular-season games last year, the 33-year-old center ",
+"shortComment": "Blackwell is dealing with a lower-body injury but should return before Opening Night, Robert Tiffin of NHL.com reports Monday.",
+"status": "Out",
+"date": "2026-09-21T15:40Z",
+"athlete": {
+"firstName": "Colin",
+"lastName": "Blackwell",
+"displayName": "Colin Blackwell",
+"shortName": "C. Blackwell",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/2590857",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"returnDate": "2026-10-02"
+}
+}
+]
+},
+{
+"id": "5",
+"displayName": "Detroit Red Wings",
+"injuries": [
+{
+"id": "593638",
+"longComment": "On Wednesday, Head coach Todd McLellan mentioned that Bear was day-to-day, and he shared the young winger's expected timeline of absence Thursday.The 19-year-old winger suited up for Monday's preseaso",
+"shortComment": "Bear (upper body) is expected to be out for the next seven to 10 days, per Max Bultman of The Athletic.",
+"status": "Out",
+"date": "2026-09-24T15:48Z",
+"athlete": {
+"firstName": "Carter",
+"lastName": "Bear",
+"displayName": "Carter Bear",
+"shortName": "C. Bear",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5291949",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Upper Body",
+"detail": "Not Specified",
+"side": "Not Specified",
+"returnDate": "2026-10-02"
+}
+},
+{
+"id": "593543",
+"longComment": "Larkin has been sidelined to begin training camp due to an upper-body injury he sustained while training. Although he hasn't yet been cleared for game action, head coach Todd McLellan said Wednesday t",
+"shortComment": "Larkin (upper body) participated in Wednesday's practice session but won't play in Thursday's preseason matchup against the Sabres, Ted Kulfan of The Detroit News reports.",
+"status": "Out",
+"date": "2026-09-23T16:37Z",
+"athlete": {
+"firstName": "Dylan",
+"lastName": "Larkin",
+"displayName": "Dylan Larkin",
+"shortName": "D. Larkin",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3114755",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Upper Body",
+"detail": "Not Specified",
+"side": "Not Specified",
+"returnDate": "2026-10-02"
+}
+}
+]
+},
+{
+"id": "6",
+"displayName": "Edmonton Oilers",
+"injuries": [
+{
+"id": "593348",
+"longComment": "ir",
+"shortComment": "ir",
+"status": "Injured Reserve",
+"date": "2026-09-20T15:46Z",
+"athlete": {
+"firstName": "Mattias",
+"lastName": "Janmark",
+"displayName": "Mattias Janmark",
+"shortName": "M. Janmark",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3042085",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "5",
+"name": "INJURY_STATUS_IR",
+"description": "Injured Reserve",
+"abbreviation": "IR"
+},
+"details": {
+"fantasyStatus": {
+"description": "IR",
+"abbreviation": "IR"
+},
+"type": "Undisclosed",
+"detail": "Surgery",
+"returnDate": "2026-09-29"
+}
+},
+{
+"id": "593191",
+"longComment": "Regula's chances of making the Opening Night roster won't be improved by his inability to play in the preseason. In order to secure a spot on the 23-man roster, Regula will need to edge out Spencer St",
+"shortComment": "Regula (undisclosed) is expected to skate during training camp but won't participate in any preseason games, Jason Gregor of Sports 1440 Edmonton reports Wednesday.",
+"status": "Out",
+"date": "2026-09-16T18:04Z",
+"athlete": {
+"firstName": "Alec",
+"lastName": "Regula",
+"displayName": "Alec Regula",
+"shortName": "A. Regula",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4331611",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-29"
+}
+}
+]
+},
+{
+"id": "26",
+"displayName": "Florida Panthers",
+"injuries": [
+{
+"id": "593580",
+"longComment": "Tkachuk wasn't going to be able to play in either of the Panthers' final two preseason games regardless, so fantasy players will turn their attention to Opening Night against Carolina on Tuesday. If T",
+"shortComment": "Tkachuk (undisclosed) is considered day-to-day, Jameson Olive of the Panthers' official site reports Wednesday.",
+"status": "Out",
+"date": "2026-09-23T18:56Z",
+"athlete": {
+"firstName": "Brady",
+"lastName": "Tkachuk",
+"displayName": "Brady Tkachuk",
+"shortName": "B. Tkachuk",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4319858",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-29"
+}
+},
+{
+"id": "593266",
+"longComment": "Gadjovich hasn't played since Oct. 25, 2025 because of the injury. He had three assists, seven PIM and 30 hits in 10 regular-season appearances last campaign. Gadjovich is expected to see time on the ",
+"shortComment": "Gadjovich (upper body) is out indefinitely, the team announced Thursday.",
+"status": "Injured Reserve",
+"date": "2026-09-17T20:53Z",
+"athlete": {
+"firstName": "Jonah",
+"lastName": "Gadjovich",
+"displayName": "Jonah Gadjovich",
+"shortName": "J. Gadjovich",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4233890",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "5",
+"name": "INJURY_STATUS_IR",
+"description": "Injured Reserve",
+"abbreviation": "IR"
+},
+"details": {
+"fantasyStatus": {
+"description": "IR-LT",
+"abbreviation": "IR-LT"
+},
+"type": "Upper Body",
+"detail": "Surgery",
+"side": "Not Specified",
+"returnDate": "2026-10-17"
+}
+},
+{
+"id": "593256",
+"longComment": "Marchand will miss Florida's first 14 regular-season games if he's able to return Nov. 2 versus Detroit. He had 27 goals, 54 points, 38 PIM and 36 hits in 52 regular-season outings with the Panthers i",
+"shortComment": "Marchand (lower body) is expected to spend October rehabbing, per Panthers TV Rinkside Reporter Katie Engleson on Thursday.",
+"status": "Injured Reserve",
+"date": "2026-09-17T19:16Z",
+"athlete": {
+"firstName": "Brad",
+"lastName": "Marchand",
+"displayName": "Brad Marchand",
+"shortName": "B. Marchand",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3852",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "5",
+"name": "INJURY_STATUS_IR",
+"description": "Injured Reserve",
+"abbreviation": "IR"
+},
+"details": {
+"fantasyStatus": {
+"description": "IR-LT",
+"abbreviation": "IR-LT"
+},
+"type": "Lower Body",
+"returnDate": "2026-11-02"
+}
+}
+]
+},
+{
+"id": "8",
+"displayName": "Los Angeles Kings",
+"injuries": [
+{
+"id": "593631",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-24T14:19Z",
+"athlete": {
+"firstName": "Corey",
+"lastName": "Perry",
+"displayName": "Corey Perry",
+"shortName": "C. Perry",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/2273",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Personal",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593632",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-24T14:19Z",
+"athlete": {
+"firstName": "Mats",
+"lastName": "Zuccarello",
+"displayName": "Mats Zuccarello",
+"shortName": "M. Zuccarello",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5560",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Shoulder",
+"detail": "Not Specified",
+"side": "Not Specified",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593635",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-24T14:19Z",
+"athlete": {
+"firstName": "Jan",
+"lastName": "Jenik",
+"displayName": "Jan Jenik",
+"shortName": "J. Jenik",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4587568",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593636",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-24T14:19Z",
+"athlete": {
+"firstName": "Jakub",
+"lastName": "Dvorak",
+"displayName": "Jakub Dvorak",
+"shortName": "J. Dvorak",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5149241",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Upper Body",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593257",
+"longComment": "Fiala is slated to begin skating on his own next week, so he is making progress. He hasn't played since suffering the injury during the 2026 Winter Olympics. Fiala is expected to serve in a top-six ca",
+"shortComment": "Fiala (lower leg fracture) is at least three weeks away from being ready to play, Zach Dooley of the Kings' official site reports Thursday.",
+"status": "Injured Reserve",
+"date": "2026-09-17T19:39Z",
+"athlete": {
+"firstName": "Kevin",
+"lastName": "Fiala",
+"displayName": "Kevin Fiala",
+"shortName": "K. Fiala",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3114743",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "5",
+"name": "INJURY_STATUS_IR",
+"description": "Injured Reserve",
+"abbreviation": "IR"
+},
+"details": {
+"fantasyStatus": {
+"description": "IR",
+"abbreviation": "IR"
+},
+"type": "Lower Leg",
+"detail": "Surgery",
+"side": "Left",
+"returnDate": "2026-10-03"
+}
+}
+]
+},
+{
+"id": "30",
+"displayName": "Minnesota Wild",
+"injuries": [
+{
+"id": "593284",
+"longComment": "This is the first timeline that's been provided regarding Gustavsson's recovery. It also means he'll be missing about a month to begin the campaign. In Gustavsson's absence, expect Jesper Wallstedt to",
+"shortComment": "Gustavsson (hip) is expected to return around early November, Joe Smith of The Athletic reports Friday.",
+"status": "Out",
+"date": "2026-09-18T22:02Z",
+"athlete": {
+"firstName": "Filip",
+"lastName": "Gustavsson",
+"displayName": "Filip Gustavsson",
+"shortName": "F. Gustavsson",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4272674",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "5",
+"name": "Goaltender",
+"displayName": "Goaltender",
+"abbreviation": "G",
+"leaf": false
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Hip",
+"detail": "Surgery",
+"returnDate": "2026-11-01"
+}
+}
+]
+},
+{
+"id": "10",
+"displayName": "Montreal Canadiens",
+"injuries": [
+{
+"id": "593643",
+"longComment": "While Demidov was originally planning to resume skating Thursday, he took a second therapy day to fully heal up after taking a shot off the foot in Monday's preseason game.The 20-year-old right winger",
+"shortComment": "Demidov (foot) was deemed day-to-day, but is not expected to miss the start of the regular season, per Stu Cowan of The Montreal Gazette.",
+"status": "Day-To-Day",
+"date": "2026-09-24T16:35Z",
+"athlete": {
+"firstName": "Ivan",
+"lastName": "Demidov",
+"displayName": "Ivan Demidov",
+"shortName": "I. Demidov",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5216860",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Foot",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593153",
+"longComment": "Reports surfaced early in the week that Guhle would miss the start of the 2026-27 campaign following offseason surgery, and the nature of his procedure and a return timetable have now been revealed. T",
+"shortComment": "The Canadiens announced Wednesday that Guhle is recovering from a minor surgery to his adductor muscle that he underwent over the summer, and he's expected to return in 4-5 weeks.",
+"status": "Out",
+"date": "2026-09-16T14:48Z",
+"athlete": {
+"firstName": "Kaiden",
+"lastName": "Guhle",
+"displayName": "Kaiden Guhle",
+"shortName": "K. Guhle",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4697399",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Groin",
+"detail": "Surgery",
+"side": "Not Specified",
+"returnDate": "2026-10-23"
+}
+}
+]
+},
+{
+"id": "11",
+"displayName": "New Jersey Devils",
+"injuries": [
+{
+"id": "593247",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-17T17:20Z",
+"athlete": {
+"firstName": "Johnathan",
+"lastName": "Kovacevic",
+"displayName": "Johnathan Kovacevic",
+"shortName": "J. Kovacevic",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4587933",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Knee",
+"side": "Right",
+"returnDate": "2026-10-01"
+}
+},
+{
+"id": "593245",
+"longComment": "Bjugstad sustained his injury in early September while doing offseason training, and he'll be unavailable for a sizable portion of the 2026-27 campaign after undergoing surgery. He made 61 regular-sea",
+"shortComment": "The Devils announced Thursday that Bjugstad underwent successful surgery to repair a torn left pectoral muscle last week and will be sidelined for approximately 4-6 months.",
+"status": "Out",
+"date": "2026-09-17T17:10Z",
+"athlete": {
+"firstName": "Nick",
+"lastName": "Bjugstad",
+"displayName": "Nick Bjugstad",
+"shortName": "N. Bjugstad",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5828",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Pectoral",
+"detail": "Surgery",
+"side": "Left",
+"returnDate": "2027-01-19"
+}
+}
+]
+},
+{
+"id": "12",
+"displayName": "New York Islanders",
+"injuries": [
+{
+"id": "593524",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-23T13:37Z",
+"athlete": {
+"firstName": "Daylan",
+"lastName": "Kuefler",
+"displayName": "Daylan Kuefler",
+"shortName": "D. Kuefler",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5145509",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-25"
+}
+},
+{
+"id": "593259",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-17T19:27Z",
+"athlete": {
+"firstName": "Quinn",
+"lastName": "Finley",
+"displayName": "Quinn Finley",
+"shortName": "Q. Finley",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5188344",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Shoulder",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593202",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-16T19:05Z",
+"athlete": {
+"firstName": "Mathew",
+"lastName": "Barzal",
+"displayName": "Mathew Barzal",
+"shortName": "M. Barzal",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3899946",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Knee",
+"returnDate": "2026-09-30"
+}
+}
+]
+},
+{
+"id": "13",
+"displayName": "New York Rangers",
+"injuries": [
+{
+"id": "593641",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-24T15:40Z",
+"athlete": {
+"firstName": "Vincent",
+"lastName": "Iorio",
+"displayName": "Vincent Iorio",
+"shortName": "V. Iorio",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4874915",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"returnDate": "2026-09-25"
+}
+},
+{
+"id": "593516",
+"longComment": "Based on his timeline, Sykora will almost certainly be designated for non-roster injured reserve to start the year and free up a roster spot for the Rangers. Prior to getting hurt, the 22-year-old win",
+"shortComment": "Sykora (lower body) is expected to be out of action for 4-5 months, Colin Stephenson of Newsday reports Wednesday.",
+"status": "Out",
+"date": "2026-09-23T14:15Z",
+"athlete": {
+"firstName": "Adam",
+"lastName": "Sykora",
+"displayName": "Adam Sykora",
+"shortName": "A. Sykora",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5080232",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"returnDate": "2027-01-25"
+}
+},
+{
+"id": "593178",
+"longComment": "Thompson was a long shot to make the Opening Night roster even prior to getting hurt. Now, the 24-year-old center will also certainly start the year with AHL Hartford once given the all-clear. Given h",
+"shortComment": "Thompson (undisclosed) is considered week-to-week heading into training camp, Peter Baugh of The Athletic reports Wednesday.",
+"status": "Out",
+"date": "2026-09-16T17:17Z",
+"athlete": {
+"firstName": "Aidan",
+"lastName": "Thompson",
+"displayName": "Aidan Thompson",
+"shortName": "A. Thompson",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5136624",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Undisclosed",
+"detail": "Not Specified",
+"side": "Not Specified",
+"returnDate": "2026-09-29"
+}
+}
+]
+},
+{
+"id": "14",
+"displayName": "Ottawa Senators",
+"injuries": [
+{
+"id": "593643",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-24T16:05Z",
+"athlete": {
+"firstName": "Shane",
+"lastName": "Pinto",
+"displayName": "Shane Pinto",
+"shortName": "S. Pinto",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4565255",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593637",
+"longComment": "Donovan was likely a long shot to make the roster even prior to getting hurt, though other injuries on the blue line could have opened the door for him. At this point, the 22-year-old defenseman will ",
+"shortComment": "Donovan was absent from practice Thursday due to an undisclosed injury, Bruce Garrioch of Postmedia reports.",
+"status": "Day-To-Day",
+"date": "2026-09-24T15:47Z",
+"athlete": {
+"firstName": "Jorian",
+"lastName": "Donovan",
+"displayName": "Jorian Donovan",
+"shortName": "J. Donovan",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5102979",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593548",
+"longComment": "Foegele has dealt with an undisclosed injury for at least a week, and he isn't yet ready to return. Although he's been ruled out for Wednesday's split-squad action, head coach Travis Green said that h",
+"shortComment": "Foegele (undisclosed) won't appear in either of the Senators' split-squad preseason games against Toronto on Wednesday, Claire Hanna of TSN reports.",
+"status": "Out",
+"date": "2026-09-23T16:59Z",
+"athlete": {
+"firstName": "Warren",
+"lastName": "Foegele",
+"displayName": "Warren Foegele",
+"shortName": "W. Foegele",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3151036",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593547",
+"longComment": "Zub had five goals, 30 points, 57 PIM, 66 hits and 120 blocks in 81 regular-season appearances with Ottawa in 2025-26. It remains to be seen how long he will be on the shelf for, but he has been out s",
+"shortComment": "Zub (knee) isn't expected to be ready for Ottawa's season opener in Toronto on Oct. 3, per TSN 1200 Ottawa on Wednesday.",
+"status": "Out",
+"date": "2026-09-23T16:58Z",
+"athlete": {
+"firstName": "Artem",
+"lastName": "Zub",
+"displayName": "Artem Zub",
+"shortName": "A. Zub",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4712021",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Knee",
+"returnDate": "2026-10-05"
+}
+},
+{
+"id": "593545",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-23T16:52Z",
+"athlete": {
+"firstName": "Jordan",
+"lastName": "Spence",
+"displayName": "Jordan Spence",
+"shortName": "J. Spence",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4588190",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593546",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-23T16:52Z",
+"athlete": {
+"firstName": "Jake",
+"lastName": "Sanderson",
+"displayName": "Jake Sanderson",
+"shortName": "J. Sanderson",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4697386",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Undisclosed",
+"detail": "Not Specified",
+"side": "Not Specified",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593542",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-23T16:27Z",
+"athlete": {
+"firstName": "Kurtis",
+"lastName": "MacDermid",
+"displayName": "Kurtis MacDermid",
+"shortName": "K. MacDermid",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/2992930",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Upper Body",
+"returnDate": "2026-09-26"
+}
+}
+]
+},
+{
+"id": "15",
+"displayName": "Philadelphia Flyers",
+"injuries": [
+{
+"id": "593630",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-24T14:18Z",
+"athlete": {
+"firstName": "Denver",
+"lastName": "Barkey",
+"displayName": "Denver Barkey",
+"shortName": "D. Barkey",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5173105",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593625",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-24T13:14Z",
+"athlete": {
+"firstName": "Dan",
+"lastName": "Vladar",
+"displayName": "Dan Vladar",
+"shortName": "D. Vladar",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3942459",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "5",
+"name": "Goaltender",
+"displayName": "Goaltender",
+"abbreviation": "G",
+"leaf": false
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Upper Body",
+"returnDate": "2026-09-30"
+}
+}
+]
+},
+{
+"id": "16",
+"displayName": "Pittsburgh Penguins",
+"injuries": [
+{
+"id": "593661",
+"longComment": "ir-nr",
+"shortComment": "ir-nr",
+"status": "Injured Reserve",
+"date": "2026-09-24T18:25Z",
+"athlete": {
+"firstName": "Gabriel",
+"lastName": "D'Aigle",
+"displayName": "Gabriel D'Aigle",
+"shortName": "G. D'Aigle",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5453133",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "5",
+"name": "Goaltender",
+"displayName": "Goaltender",
+"abbreviation": "G",
+"leaf": false
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "5",
+"name": "INJURY_STATUS_IR",
+"description": "Injured Reserve",
+"abbreviation": "IR"
+},
+"details": {
+"fantasyStatus": {
+"description": "IR-NR",
+"abbreviation": "IR-NR"
+},
+"type": "Undisclosed",
+"returnDate": "2026-10-29"
+}
+},
+{
+"id": "593653",
+"longComment": "ir-nr",
+"shortComment": "ir-nr",
+"status": "Injured Reserve",
+"date": "2026-09-24T18:16Z",
+"athlete": {
+"firstName": "Melvin",
+"lastName": "Fernström",
+"displayName": "Melvin Fernström",
+"shortName": "M. Fernström",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5290880",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "5",
+"name": "INJURY_STATUS_IR",
+"description": "Injured Reserve",
+"abbreviation": "IR"
+},
+"details": {
+"fantasyStatus": {
+"description": "IR-NR",
+"abbreviation": "IR-NR"
+},
+"type": "Undisclosed",
+"returnDate": "2026-10-13"
+}
+},
+{
+"id": "593644",
+"longComment": "Kindel suffered a lower-body injury during Monday's preseason game against the Sabres and was initially labeled as day-to-day. However, the team is seeking out further information about the injury, wh",
+"shortComment": "The Penguins announced Thursday that Kindel (lower body) is undergoing further testing and is considered week-to-week, Josh Yohe of The Athletic reports.",
+"status": "Out",
+"date": "2026-09-24T16:47Z",
+"athlete": {
+"firstName": "Ben",
+"lastName": "Kindel",
+"displayName": "Ben Kindel",
+"shortName": "B. Kindel",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5291947",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"returnDate": "2026-10-03"
+}
+},
+{
+"id": "593633",
+"longComment": "Kuzmenko will be away from the team for an undetermined amount of time while attending to this personal matter. Once the 30-year-old winger is back with the club, he should step right back into a midd",
+"shortComment": "Kuzmenko is returning to Russia following the death of his father, the team announced Thursday.",
+"status": "Out",
+"date": "2026-09-24T15:10Z",
+"athlete": {
+"firstName": "Andrei",
+"lastName": "Kuzmenko",
+"displayName": "Andrei Kuzmenko",
+"shortName": "A. Kuzmenko",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5077308",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Personal",
+"returnDate": "2026-09-30"
+}
+},
+{
+"id": "593598",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-23T19:39Z",
+"athlete": {
+"firstName": "Justin",
+"lastName": "Brazeau",
+"displayName": "Justin Brazeau",
+"shortName": "J. Brazeau",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4063605",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593395",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-21T15:15Z",
+"athlete": {
+"firstName": "Oliver",
+"lastName": "Okuliar",
+"displayName": "Oliver Okuliar",
+"shortName": "O. Okuliar",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5209662",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"detail": "Not Specified",
+"side": "Not Specified",
+"returnDate": "2026-09-30"
+}
+},
+{
+"id": "593393",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-21T15:07Z",
+"athlete": {
+"firstName": "Blake",
+"lastName": "Lizotte",
+"displayName": "Blake Lizotte",
+"shortName": "B. Lizotte",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4316983",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Upper Body",
+"returnDate": "2026-10-05"
+}
+}
+]
+},
+{
+"id": "18",
+"displayName": "San Jose Sharks",
+"injuries": [
+{
+"id": "593647",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-24T17:49Z",
+"athlete": {
+"firstName": "Alex",
+"lastName": "Barre-Boulet",
+"displayName": "Alex Barre-Boulet",
+"shortName": "A. Barre-Boulet",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4270820",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593626",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-24T13:15Z",
+"athlete": {
+"firstName": "Adam",
+"lastName": "Gaudette",
+"displayName": "Adam Gaudette",
+"shortName": "A. Gaudette",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3942868",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Upper Body",
+"returnDate": "2026-09-26"
+}
+},
+{
+"id": "593262",
+"longComment": "Lund logged 11 NHL games back in 2024-25 in which he garnered two goals, one assist and 12 shots while averaging 11:30 of ice time. With his injury likely setting him back, the 22-year-old center will",
+"shortComment": "Lund (upper body) is expected to miss around a month, Curtis Pashelka of The San Jose Mercury News reports Thursday.",
+"status": "Out",
+"date": "2026-09-17T20:27Z",
+"athlete": {
+"firstName": "Cam",
+"lastName": "Lund",
+"displayName": "Cam Lund",
+"shortName": "C. Lund",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5080203",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Upper Body",
+"returnDate": "2026-10-19"
+}
+},
+{
+"id": "593261",
+"longComment": "Musty was always going to face an uphill battle to secure a spot on the Opening Night roster. This injury will further cement Musty as an AHL player this year, though he could get a chance to make his",
+"shortComment": "Musty will be out long-term due to his upper-body injury, Curtis Pashelka of The San Jose Mercury News reports Thursday.",
+"status": "Out",
+"date": "2026-09-17T20:21Z",
+"athlete": {
+"firstName": "Quentin",
+"lastName": "Musty",
+"displayName": "Quentin Musty",
+"shortName": "Q. Musty",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5149209",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Upper Body",
+"returnDate": "2026-12-01"
+}
+},
+{
+"id": "593260",
+"longComment": "Keyser's injury led the team to sign Ilya Samsonov ahead of training camp. Even without his long-term injury, Keyser was a near-lock to spend the bulk of the season in the minors with AHL San Jose.",
+"shortComment": "Keyser has suffered a long-term upper-body injury, Curtis Pashelka of The San Jose Mercury News reports Thursday.",
+"status": "Out",
+"date": "2026-09-17T20:17Z",
+"athlete": {
+"firstName": "Kyle",
+"lastName": "Keyser",
+"displayName": "Kyle Keyser",
+"shortName": "K. Keyser",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4329962",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "5",
+"name": "Goaltender",
+"displayName": "Goaltender",
+"abbreviation": "G",
+"leaf": false
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Upper Body",
+"returnDate": "2026-12-01"
+}
+}
+]
+},
+{
+"id": "124292",
+"displayName": "Seattle Kraken",
+"injuries": [
+{
+"id": "593476",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-22T17:26Z",
+"athlete": {
+"firstName": "Jake",
+"lastName": "O'Brien",
+"displayName": "Jake O'Brien",
+"shortName": "J. O'Brien",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5291944",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "4",
+"name": "Minors",
+"type": "minors",
+"abbreviation": "Minors"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Lower Body",
+"returnDate": "2026-09-24"
+}
+}
+]
+},
+{
+"id": "19",
+"displayName": "St. Louis Blues",
+"injuries": [
+{
+"id": "593406",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-21T16:58Z",
+"athlete": {
+"firstName": "Tyler",
+"lastName": "Tucker",
+"displayName": "Tyler Tucker",
+"shortName": "T. Tucker",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4587904",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Knee",
+"returnDate": "2026-09-26"
+}
+}
+]
+},
+{
+"id": "20",
+"displayName": "Tampa Bay Lightning",
+"injuries": [
+{
+"id": "593156",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-16T15:13Z",
+"athlete": {
+"firstName": "Dominic",
+"lastName": "James",
+"displayName": "Dominic James",
+"shortName": "D. James",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4997033",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Hand",
+"returnDate": "2026-10-13"
+}
+},
+{
+"id": "593155",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-16T15:09Z",
+"athlete": {
+"firstName": "Yanni",
+"lastName": "Gourde",
+"displayName": "Yanni Gourde",
+"shortName": "Y. Gourde",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3094261",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Hip",
+"detail": "Surgery",
+"returnDate": "2026-12-02"
+}
+}
+]
+},
+{
+"id": "21",
+"displayName": "Toronto Maple Leafs",
+"injuries": [
+{
+"id": "593645",
+"longComment": "Paul exited Wednesday's preseason game against the Senators due to his injury, and Hiller initially downplayed the severity of the issue. However, Hiller said during his press availability Thursday th",
+"shortComment": "Head coach Jim Hiller said Thursday that Paul (undisclosed) is considered day-to-day, David Alter of The Hockey News reports.",
+"status": "Day-To-Day",
+"date": "2026-09-24T16:54Z",
+"athlete": {
+"firstName": "Nick",
+"lastName": "Paul",
+"displayName": "Nick Paul",
+"shortName": "N. Paul",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3042111",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-29"
+}
+},
+{
+"id": "593521",
+"longComment": "Joshua's availability for the Opening Night clash with the Canadiens on Sept. 29 remains in doubt. If the 30-year-old winger makes the lineup, he will likely play a bottom-six role and could challenge",
+"shortComment": "Joshua is dealing with a core muscle injury and remains day-to-day, Luke Fox of Sportsnet reports Wednesday.",
+"status": "Out",
+"date": "2026-09-23T14:40Z",
+"athlete": {
+"firstName": "Dakota",
+"lastName": "Joshua",
+"displayName": "Dakota Joshua",
+"shortName": "D. Joshua",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4588638",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Abdomen",
+"returnDate": "2026-09-29"
+}
+},
+{
+"id": "593162",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-16T15:33Z",
+"athlete": {
+"firstName": "William",
+"lastName": "Villeneuve",
+"displayName": "William Villeneuve",
+"shortName": "W. Villeneuve",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4697767",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "4",
+"name": "Minors",
+"type": "minors",
+"abbreviation": "Minors"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Knee",
+"detail": "Surgery",
+"side": "Not Specified",
+"returnDate": "2026-10-31"
+}
+},
+{
+"id": "593160",
+"longComment": "Chayka indicated last week that Domi would miss the start of training camp due to complications related to his offseason surgery, but Wednesday's update indicates that he's slated to miss all of train",
+"shortComment": "General manager John Chayka said Wednesday that Domi (back) failed his physical and will be out indefinitely, David Pagnotta of The Fourth Period reports.",
+"status": "Out",
+"date": "2026-09-16T15:27Z",
+"athlete": {
+"firstName": "Max",
+"lastName": "Domi",
+"displayName": "Max Domi",
+"shortName": "M. Domi",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3042014",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Back",
+"detail": "Surgery",
+"returnDate": "2026-11-07"
+}
+}
+]
+},
+{
+"id": "129764",
+"displayName": "Utah Mammoth",
+"injuries": [
+{
+"id": "593611",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-24T00:46Z",
+"athlete": {
+"firstName": "Michael",
+"lastName": "Carcone",
+"displayName": "Michael Carcone",
+"shortName": "M. Carcone",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4031645",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Undisclosed",
+"detail": "Not Specified",
+"side": "Not Specified",
+"returnDate": "2026-10-01"
+}
+},
+{
+"id": "593604",
+"longComment": "Lamoureux sustained the injury during Tuesday's preseason game against Los Angeles. He had five goals, 20 points and 75 PIM in 65 regular-season appearances with AHL Tucson in 2025-26. Lamoureux might",
+"shortComment": "Lamoureux is expected to miss some time due to his upper-body injury, per Brogan Houston of the Deseret News on Wednesday.",
+"status": "Out",
+"date": "2026-09-23T21:51Z",
+"athlete": {
+"firstName": "Maveric",
+"lastName": "Lamoureux",
+"displayName": "Maveric Lamoureux",
+"shortName": "M. Lamoureux",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5080177",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Upper Body",
+"returnDate": "2026-10-01"
+}
+}
+]
+},
+{
+"id": "22",
+"displayName": "Vancouver Canucks",
+"injuries": [
+{
+"id": "593627",
+"longComment": "Demko wasn't going to be ready for training camp and this latest shift would seem to indicate he won't be ready for the start of the 2026-27 campaign. With his continued injury problems, the Canucks w",
+"shortComment": "Demko (hip) has been designated for injured reserve, per the NHL media site Thursday.",
+"status": "Injured Reserve",
+"date": "2026-09-24T14:32Z",
+"athlete": {
+"firstName": "Thatcher",
+"lastName": "Demko",
+"displayName": "Thatcher Demko",
+"shortName": "T. Demko",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3096217",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "5",
+"name": "Goaltender",
+"displayName": "Goaltender",
+"abbreviation": "G",
+"leaf": false
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "5",
+"name": "INJURY_STATUS_IR",
+"description": "Injured Reserve",
+"abbreviation": "IR"
+},
+"details": {
+"fantasyStatus": {
+"description": "IR",
+"abbreviation": "IR"
+},
+"type": "Hip",
+"detail": "Surgery",
+"returnDate": "2026-09-29"
+}
+},
+{
+"id": "593262",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-17T19:31Z",
+"athlete": {
+"firstName": "Mackenzie",
+"lastName": "MacEachern",
+"displayName": "Mackenzie MacEachern",
+"shortName": "M. MacEachern",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3069342",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-26"
+}
+}
+]
+},
+{
+"id": "37",
+"displayName": "Vegas Golden Knights",
+"injuries": [
+{
+"id": "593517",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-23T13:37Z",
+"athlete": {
+"firstName": "Raphael",
+"lastName": "Lavoie",
+"displayName": "Raphael Lavoie",
+"shortName": "R. Lavoie",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4565261",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-24"
+}
+},
+{
+"id": "593245",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-17T15:50Z",
+"athlete": {
+"firstName": "Lukas",
+"lastName": "Cormier",
+"displayName": "Lukas Cormier",
+"shortName": "L. Cormier",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4697678",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Undisclosed",
+"returnDate": "2026-09-29"
+}
+}
+]
+},
+{
+"id": "23",
+"displayName": "Washington Capitals",
+"injuries": [
+{
+"id": "593630",
+"longComment": "Head coach Spencer Carbury mentioned that it's not essential for Ovechkin to play in the preseason in order for him to be ready for opening night. However, the 41-year-old star's presence at practice ",
+"shortComment": "Ovechkin (lower body) was a full participant in Thursday's practice and has a chance to play in Friday's preseason game against the Bruins, per Tom Gulitti.",
+"status": "Out",
+"date": "2026-09-24T14:42Z",
+"athlete": {
+"firstName": "Alex",
+"lastName": "Ovechkin",
+"displayName": "Alex Ovechkin",
+"shortName": "A. Ovechkin",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3101",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "2",
+"name": "Left Wing",
+"displayName": "Left Wing",
+"abbreviation": "LW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Lower Body",
+"returnDate": "2026-10-02"
+}
+},
+{
+"id": "593293",
+"longComment": "out",
+"shortComment": "out",
+"status": "Out",
+"date": "2026-09-19T14:20Z",
+"athlete": {
+"firstName": "Patrick",
+"lastName": "Thomas",
+"displayName": "Patrick Thomas",
+"shortName": "P. Thomas",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5188548",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Upper Body",
+"returnDate": "2026-10-03"
+}
+}
+]
+},
+{
+"id": "28",
+"displayName": "Winnipeg Jets",
+"injuries": [
+{
+"id": "593518",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-23T13:37Z",
+"athlete": {
+"firstName": "Walker",
+"lastName": "Duehr",
+"displayName": "Walker Duehr",
+"shortName": "W. Duehr",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/4319940",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "3",
+"name": "Right Wing",
+"displayName": "Right Wing",
+"abbreviation": "RW",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Lower Body",
+"returnDate": "2026-09-25"
+}
+},
+{
+"id": "593527",
+"longComment": "day-to-day",
+"shortComment": "day-to-day",
+"status": "Day-To-Day",
+"date": "2026-09-23T13:37Z",
+"athlete": {
+"firstName": "Garrett",
+"lastName": "Brown",
+"displayName": "Garrett Brown",
+"shortName": "G. Brown",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5104207",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "1",
+"name": "Center",
+"displayName": "Center",
+"abbreviation": "C",
+"leaf": true
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "6",
+"name": "INJURY_STATUS_DAYTODAY",
+"description": "day-to-day",
+"abbreviation": "DD"
+},
+"details": {
+"fantasyStatus": {
+"description": "Day-To-Day",
+"abbreviation": "Day-To-Day"
+},
+"type": "Lower Body",
+"returnDate": "2026-09-25"
+}
+},
+{
+"id": "593263",
+"longComment": "Salomonsson skated in a regular sweater ahead of the Jets' practice session to begin training camp Thursday, but it appears as though he's still in his recovery process after undergoing shoulder surge",
+"shortComment": "Head coach Scott Arniel said Thursday that Salomonsson (shoulder) is targeting the end of October for a return date, Mitchell Clinton of the Jets' official site reports.",
+"status": "Out",
+"date": "2026-09-17T20:29Z",
+"athlete": {
+"firstName": "Elias",
+"lastName": "Salomonsson",
+"displayName": "Elias Salomonsson",
+"shortName": "E. Salomonsson",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/5080223",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "4",
+"name": "Defense",
+"displayName": "Defense",
+"abbreviation": "D",
+"leaf": true
+},
+"status": {
+"id": "4",
+"name": "Minors",
+"type": "minors",
+"abbreviation": "Minors"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "4",
+"name": "INJURY_STATUS_OUT",
+"description": "out",
+"abbreviation": "O"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Shoulder",
+"detail": "Surgery",
+"side": "Not Specified",
+"returnDate": "2026-10-29"
+}
+},
+{
+"id": "593235",
+"longComment": "suspension",
+"shortComment": "suspension",
+"status": "Suspension",
+"date": "2026-09-17T01:27Z",
+"athlete": {
+"firstName": "Connor",
+"lastName": "Hellebuyck",
+"displayName": "Connor Hellebuyck",
+"shortName": "C. Hellebuyck",
+"links": [
+{
+"language": "en-US",
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/nhl/player/_/id/3020225",
+"text": "Player Card",
+"shortText": "Player Card",
+"isExternal": false,
+"isPremium": false
+}
+],
+"position": {
+"id": "5",
+"name": "Goaltender",
+"displayName": "Goaltender",
+"abbreviation": "G",
+"leaf": false
+},
+"status": {
+"id": "1",
+"name": "Active",
+"type": "active",
+"abbreviation": "Active"
+}
+},
+"source": {
+"id": "1",
+"description": "basic/manual",
+"state": "basic"
+},
+"type": {
+"id": "17",
+"name": "INJURY_STATUS_SUSPENSION",
+"description": "Suspension",
+"abbreviation": "SUSP"
+},
+"details": {
+"fantasyStatus": {
+"description": "OUT",
+"abbreviation": "OUT"
+},
+"type": "Suspension",
+"returnDate": "2026-10-02"
+}
+}
+]
+}
+]
+}

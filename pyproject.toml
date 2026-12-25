@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["live: hits real ESPN/NHL APIs; run with -m live"]
+# Live tests are excluded by a conftest hook, NOT by `-m 'not live'` here: baking
+# `-m` into addopts meant any dev passing their own `-m` silently lost the
+# exclusion and hit the real APIs. The hook opts them out unless -m says "live".
+addopts = "-q"
